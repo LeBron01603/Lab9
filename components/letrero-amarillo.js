@@ -11,6 +11,10 @@ class LetreroAmarillo extends HTMLElement {
   render() {
     this.shadowRoot.innerHTML = `
       <style>
+        :host {
+            display: block;
+        }
+
         .letrero-amarillo {
             width: 340px;
             background: var(--amarillo, #e6b34a);

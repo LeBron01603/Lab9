@@ -11,6 +11,10 @@ class LetreroAzul extends HTMLElement {
   render() {
     this.shadowRoot.innerHTML = `
       <style>
+        :host {
+            display: block;
+        }
+
         .letrero-azul {
             width: 300px;
             background: var(--azul, #0d2f5b);
