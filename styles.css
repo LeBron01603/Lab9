@@ -1,0 +1,21 @@
+:root {
+    --azul: #0d2f5b;
+    --amarillo: #e6b34a;
+    --blanco: #ffffff;
+    --gris: #e5e5e5;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.container {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
